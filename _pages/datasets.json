@@ -107,5 +107,25 @@
   ],
   "thumbnail": "https://wang-axis.github.io/_pages/images/MARS-Micro-CT-sample-dataset.png",
   "link": "https://zenodo.org/records/20111235"
+},
+  
+{
+  "name": "MARS-Heart-PCCT",
+  "description": "A multi-energy photon-counting CT dataset of a contrast-enhanced heart, acquired using a MARS spectral CT scanner, containing reconstructed images and raw acquisition data for spectral CT reconstruction, material decomposition, and biomedical image enhancement research.",
+  "details": "The MARS-Heart-PCCT dataset was provided by MARS Bioimaging Ltd., Christchurch, New Zealand, for collaborative research with the Wang-AXIS Lab at Rensselaer Polytechnic Institute. The heart was scanned using a MARS spectral photon-counting CT scanner with multiple energy measurements and an increased number of projections per rotation to obtain high-quality spectral images. The imaging supports five-material decomposition involving gadolinium (Gd), iodine (I), water, fat, and calcium. Gadolinium highlights myocardial tissue, while iodine highlights vascular structures. The dataset contains four compressed image archives and one raw acquisition data file. It supports research on spectral CT reconstruction, multi-material decomposition, photon-counting CT image restoration, and advanced biomedical imaging.",
+  "size": "28.7GB",
+  "access": "Private",
+  "location": "islamm11@axis2.bme.rpi.edu:/remote/axis-data/islamm11/MARS-Heart-Dataset",
+  "project": "Spectral Photon-Counting CT Reconstruction and Multi-Material Decomposition",
+  "contributors": [
+    "MARS Bioimaging Ltd.",
+    "Prof. Anthony Butler",
+    "Dr. Kevin Jonker",
+    "Dr. Ge Wang",
+    "Wang-AXIS Lab"
+  ],
+  "thumbnail": "https://wang-axis.github.io/_pages/images/MARS-Heart-PCCT-sample-dataset.png",
+  "link": ""
 }
+
 ]
