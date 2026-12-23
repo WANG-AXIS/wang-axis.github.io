@@ -6,7 +6,7 @@ sitemap: false
 permalink: /
 ---
 
-AI-based X-ray Imaging System (AXIS) lab is led by [Dr. Ge Wang](https://faculty.rpi.edu/ge-wang) and  [Dr. Chuang Niu](https://scholar.google.com/citations?user=aoud5NgAAAAJ&hl=en) in the 
+AI-based X-ray Imaging System (AXIS) lab is led by [Dr. Ge Wang](https://faculty.rpi.edu/ge-wang) in the 
 [Biomedical Imaging Center](https://biotech.rpi.edu/biomedical-imaging-center) directed by  [Dr. Ge Wang](https://faculty.rpi.edu/ge-wang) and  [Dr. Pingkun Yan](https://dial.rpi.edu/people/pingkun-yan), affiliated with the
 [Center for Biotechnology and Interdisciplinary Studies](http://biotech.rpi.edu/), the
 [Center for Computational Innovations](https://cci.rpi.edu/), and the
@@ -99,7 +99,7 @@ Albany Medical Center,
 HSS (Hospital for Special Surgery),
 and others. Together, we are developing theories, methods, software, systems, and workflows to shape the future of healthcare.
 
-We are grateful for all collaborators and funding agencies especially [National Institutes of Health](https://www.nih.gov/), [GE Healthcare](https://www.gehealthcare.com/), [Nvidia](https://www.nvidia.com/en-us/), and [Rensselaer Polytechnic Institute](https://www.rpi.edu).
+We are grateful for all collaborators and funding agencies especially [National Institutes of Health](https://www.nih.gov/), [GE Healthcare](https://www.gehealthcare.com/), [Nvidia](https://www.nvidia.com/en-us/), [Applied Materials](https://www.appliedmaterials.com/us/en.html), [IBM](https://research.ibm.com/labs/albany), and [Rensselaer Polytechnic Institute](https://www.rpi.edu).
 
 
 
