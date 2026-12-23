@@ -22,5 +22,7 @@ permalink: /highlights/
 * 	Competitive performance (2019) of [modularized deep learning for low-dose CT imaging](http://www.nature.com/articles/s42256-019-0057-9) relative to commercial iterative reconstruction (In [Nature Machine Intelligence](https://www.nature.com/articles/s42256-019-0057-9))
 * 	[IOP textbook on machine learning for tomographic reconstruction](https://iopscience.iop.org/book/978-0-7503-2216-4) (2019)
 * 	[National Academy of Inventors](https://news.rpi.edu/content/2019/12/03/ge-wang-named-fellow-national-academy-inventors) (2019)
-
-
+* 	[SPICE](https://doi.org/10.1109/TIP.2022.3221290) (2022) for semantic pseudo-labeling-based image clustering, narrowing the gap between unsupervised and supervised learning (in IEEE Transactions on Image Processing)
+* 	[M3FM](https://doi.org/10.1038/s41467-025-56822-w) (2025) as a medical multimodal multitask foundation model for lung cancer screening and related clinical tasks (in Nature Communications)
+* 	[PFCM](https://doi.org/10.1109/TMI.2025.3558019) (2025) for efficient single-step generative imaging based on Poisson flow consistency models (in IEEE Transactions on Medical Imaging)
+* 	[FORCE](https://doi.org/10.1109/TMI.2026.3669463) (2026) as a tomographic foundation model integrating generative AI and imaging physics for diverse CT reconstruction tasks (in IEEE Transactions on Medical Imaging)
