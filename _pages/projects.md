@@ -46,17 +46,102 @@ which is the first of its kind in the world (https://ima.umn.edu/2019-2020/SW10.
 <br/>
 <br/>
 
-# Projects in Progress
+# Active and upcoming projects: semiconductor imaging
+
+<p align = "left">
+<img src = "{{ site.url }}{{ site.baseurl }}/images/projects/projects_2026_fig1.png" style="width: 800px; max-width: 100%;">
+</p>
+<p align = "left">
+Figure 1. Conceptual illustrations: TEM metrology (left) and X-ray semiconductor tomography (right). AI-generated; not experimental data.
+</p>
+
+## TEM Metrology World Model for Advanced Semiconductor Devices
+
+The goal is to develop a transmission electron microscopy (TEM) metrology world model for advanced semiconductor devices, integrating multiscale data, physical knowledge, and artificial intelligence to enhance quantitative characterization and intelligent metrology.
+
+* Industrial grant: IBM Research; RPI PI: Ge Wang; Planned start: January 2027
+
+## AI-Powered X-Ray Tomography for Semiconductor Devices
+
+Building on our tomographic foundation model FORCE, the goal is to develop AI-powered X-ray tomography techniques for advanced semiconductor devices, integrating physics-based models and generative AI for high-resolution imaging and metrology.
+
+* Industrial grant: Applied Materials; PI: Ge Wang; Started: August 2026
+* Scientific foundation: [FORCE (IEEE Transactions on Medical Imaging, 2026)](https://doi.org/10.1109/TMI.2026.3669463)
+
+# Active projects: medical imaging
+
+<p align = "left">
+<img src = "{{ site.url }}{{ site.baseurl }}/images/projects/projects_2026_fig2.png" style="width: 800px; max-width: 100%;">
+</p>
+<p align = "left">
+Figure 2. Conceptual illustrations: virtual CT simulation (left), cardiac CT (center), and photon-counting extremity CT (right). AI-generated; not experimental data.
+</p>
+
+## AI-Based Cardiac CT
+
+The goal is to develop an AI-based approach to freeze the beating heart in CT images within a 60-millisecond time window, reduce motion blurring, and facilitate analysis of coronary artery plaque.
+
+* NIH/NIBIB R01EB032807; PI: Hengyong Yu; RPI subcontract PI: Ge Wang; 03/01/2023–02/28/2027
+
+## Unsupervised Deep Photon-Counting CT Reconstruction for Human Extremity Imaging
+
+The goal is to develop unsupervised deep learning methods for few-view, low-dose image reconstruction with improved spatial resolution and computational efficiency, without requiring ground-truth images for training.
+
+* NIH/NIBIB R01EB034737; PI: Hengyong Yu; RPI subcontract PI: Ge Wang; 07/01/2023–04/30/2027
+
+<br/>
+<br/>
+<br/>
+
+# Emerging research directions
+
+## Tomographic Foundation Models
+
+Building on FORCE and physics-inspired generative models, we aim to develop generalizable foundation models for tomographic imaging across modalities, acquisition protocols, and clinical and industrial applications, integrating generative AI, imaging physics, and data consistency.
+
+## Medical Multimodal Multitask Foundation Models
+
+Building on M3FM, we aim to develop specialty-oriented generalist medical AI systems integrating medical images, clinical records, and other patient information for comprehensive screening, diagnosis, prognosis, and personalized healthcare.
+
+## Physics-Inspired Generative AI
+
+We investigate diffusion models, Poisson flow generative models, consistency models, and related mathematical frameworks for efficient and reliable image reconstruction, enhancement, synthesis, and analysis.
+
+## Privacy-Preserving Synthetic Medical Data
+
+We investigate generative models for realistic, diverse, and privacy-preserving synthetic medical images, enabling responsible data sharing and collaborative development of medical AI.
+
+## Agentic AI for Imaging and Scientific Discovery
+
+We investigate AI copilots and autonomous agents for imaging system design, reconstruction, scientific hypothesis generation, experimental optimization, and knowledge discovery, emphasizing human–AI collaboration.
+
+## Simultaneous CT-MRI and Omni-Tomography
+
+We investigate integrated multimodality imaging systems for simultaneous acquisition and synergistic reconstruction of complementary structural, functional, and molecular information.
+
+* Wang G, Zhang J, Gao H, Weir V, Yu HY, Cong WX, Xu XC, Shen HO, Bennett J, Furth M, Wang Y, Vannier MW: Towards Omni-Tomography – Grand Fusion of Multiple Modalities for Simultaneous Interior Tomography. PLoS ONE 7(6):e39700. doi:10.1371/journal.pone.0039700, 2012
+* Wang G, Kalra M, Murugan V, Xi Y, Gjesteby L, Getzin M, Yang QS, Cong WX, Vannier MW: Simultaneous CT-MRI: Next chapter of multi-modality imaging. Med. Phys. 42:5879-5889, 2015
+* Gjesteby L, Xi Y, Kalra M, Yang QS, Wang G: Hybrid imaging system for simultaneous spiral MR and X-ray (MRX) scans. IEEE Access, DOI:10.1109/ACCESS.2016.2637660, 2016
+*	Peng YT, Li MZ, Grandinetti J, Wang G, Jia X: Top-level Design and Simulated Performance of the First Portable CT-MR scanner. IEEE Access, doi:10.1109/ACCESS.2022.3208278, 2022
+
+## Auto-driving Vehicle for Affordable Tomo-Analytic Robots (AVATAR)
+
+We envision integrating autonomous driving, robotics, medical imaging, AI, and telemedicine into mobile platforms for accessible and affordable cancer screening, diagnosis, and follow-up, particularly in underserved communities.
+
+Further reading: [Towards Omni-Tomography (2012)](https://doi.org/10.1371/journal.pone.0039700); [Portable CT-MR scanner (2022)](https://doi.org/10.1109/ACCESS.2022.3208278); [AVATAR bilingual blog](https://mp.weixin.qq.com/s/dsZnqY-CeDYn1uBrZAFIXw)
+
+<br/>
+<br/>
+<br/>
+
+# Selected completed projects
 
 ## Constrained Disentanglement for CT Metal Artifact Reduction
 
-The goal is to develop deep learning algorithms for CT metal artifact reduction in the context of proton therapy.
-
+Deep learning for CT metal artifact reduction in proton therapy.
 
 <p align = "left">
 <img src = "https://raw.githubusercontent.com/WANG-AXIS/wang-axis.github.io/master/images/projects/constrained_disentanglement.png" width="600">
-</p>
-<p align = "left">
 </p>
 
 * Grant: NIH/NIBIB R01EB031102
@@ -64,29 +149,25 @@ The goal is to develop deep learning algorithms for CT metal artifact reduction 
 * Period: 09/01/2021 – 08/31/2025
 * For more details, [visit website](https://deepcodemar.github.io/)
 
-## Photon-counting CT and Optical Molecular Tomography
+## Photon-Counting CT and Optical Molecular Tomography
 
-The goal is to develop a preclinical x-ray and optical prototype for High-dimensional Optical Tomography (HOT) Guided-by Energy-resolved Micro-CT (GEM), visualize breast tumor heterogeneity, HER2 expression and dimerization, and therapeutic response in mice.
+Preclinical hybrid energy-resolved micro-CT and optical tomography for breast tumor heterogeneity and treatment response.
 
 <p align = "left">
 <img src = "https://raw.githubusercontent.com/WANG-AXIS/wang-axis.github.io/master/images/projects/photon_counting.png" width="600">
 </p>
-<p align = "left">
-</p>
 
-* Grant: NIH/NCI R01CA237267 
+* Grant: NIH/NCI R01CA237267
 * Multi-PIs: Ge Wang\*, Xavier Intes, Barroso, Margarida (Albany Medical Center)
 * Period: 09/01/2019 – 08/31/2024
 * For more details, [visit website](https://hotgem.github.io/)
 
 ## Adversarially Based Virtual CT Workflow for Evaluation of AI Imaging
 
-The goal is to develop an FDA workflow evaluating, approving, and monitoring AI imaging software. This project would be a key element in the future healthcare metaverse.
+Virtual CT workflow for regulatory evaluation and monitoring of AI imaging software.
 
 <p align = "left">
 <img src = "https://raw.githubusercontent.com/WANG-AXIS/wang-axis.github.io/master/images/projects/adversarially_based_ct2.png" width="600">
-</p>
-<p align = "left">
 </p>
 
 * Grant: NIH/NIBIB R01EB032716
@@ -94,83 +175,41 @@ The goal is to develop an FDA workflow evaluating, approving, and monitoring AI 
 * Period: 04/01/2022 – 03/31/2026
 * For more details, [visit website](https://ctaiworkflow.github.io/)
 
-## Cardiac CT Deblooming 
+## Cardiac CT Deblooming
 
-The goal is to use deep learning to eliminate blooming artifacts in cardiac CT images without costly redesign of the CT hardware. This will be based on a dual-domain workflow from sinogram processing through image reconstruction to image analysis.
-
+Dual-domain deep learning to mitigate blooming artifacts without expensive hardware redesign.
 
 <p align = "left">
 <img src = "https://raw.githubusercontent.com/WANG-AXIS/wang-axis.github.io/master/images/projects/cardiac_ct_deblooming.png" width="600">
 </p>
-<p align = "left">
-</p>
 
-* Grant: NIH/NIBIB R01HL151561
+* Grant: NIH R01HL151561
 * Multi-PIs: Bruno De Man\* (GE), Ge Wang, James Min (Cleerly/Cornell)
 * Period: 04/01/2020 – 06/30/2025
 
-## AI-based Cardiac CT
-
-The goal is to develop an artificial intelligence (AI)-based approach to freeze the beating heart in CT images within a 60-millisecond time window (1/20 of a heart beat), eliminate the motion blurring in these images, and facilitate analysis of plaque buildup in these arteries.
-
-* Grant: NIH/NIBIB R01EB032807
-* PI: Hengyong Yu
-* Subcontract PI: Ge Wang
-* Period: 03/01/2023 – 02/28/2027
-
-## Unsupervised Deep Photon-Counting Computed Tomography Reconstruction for Human Extremity Imaging
-
-The goal of this project is to develop an Unsupervised Deep Learning Approach (UDLA) for few-view and low-dose image reconstruction, with much higher spatial resolution and computational efficiency, without the requirement of ground-truth for training.
-
-* Grant: NIH/NIBIB R01EB034737 
-* PI: Hengyong Yu
-* Subcontract PI: Ge Wang
-* Period: 07/01/2023 – 04/30/2027
-
 ## SPECT with a Compton Camera for Thyroid Cancer Imaging
 
-This goal is to design a high-efficiency and high-quality Compton camera based tomographic imaging system.
+Design of a high-efficiency tomographic imaging system based on a Compton camera.
 
 * Grant: NIH/NCI R21CA264772
 * MPIs: Hengyong Yu\*, Ge Wang
 * Project schedule: 05/01/2021 – 08/30/2024
 
-
 ## Radiomic Markers of Response and Recurrence for Cancer Patients
 
-The goal is to develop and validate robust imaging features by standardizing image acquisition, improve automated tools for clinical trial use, and validate the predictive power of imaging features with external data.
+Development and external validation of robust quantitative imaging features.
 
 * Grant: NIH/NCI R01CA233888
 * Sub-PI: Wang
 * Project schedule: 03/01/2019 – 08/31/2024
 
-
 ## Deep Learning for Medical CT
 
-The goal is to develop medical CT algorithms.
+Development of medical CT algorithms.
 
 * Industrial grant: General Electric (USA)
 * PI: Wang
 * Project schedule: 01/01/2021– 12/31/2024
-
-<br/>
-<br/>
-<br/>
-
-
-
-# Investigation in Progress
-
-## Simultaneous CT-MRI Systems (Either High-end or Portable)
-
-* Wang G, Zhang J, Gao H, Weir V, Yu HY, Cong WX, Xu XC, Shen HO, Bennett J, Furth M, Wang Y, Vannier MW: Towards Omni-Tomography – Grand Fusion of Multiple Modalities for Simultaneous Interior Tomography. PLoS ONE 7(6):e39700. doi:10.1371/journal.pone.0039700, 2012
-* Wang G, Kalra M, Murugan V, Xi Y, Gjesteby L, Getzin M, Yang QS, Cong WX, Vannier MW: Simultaneous CT-MRI: Next chapter of multi-modality imaging. Med. Phys. 42:5879-5889, 2015
-* Gjesteby L, Xi Y, Kalra M, Yang QS, Wang G: Hybrid imaging system for simultaneous spiral MR and X-ray (MRX) scans. IEEE Access, DOI:10.1109/ACCESS.2016.2637660, 2016
-*	Peng YT, Li MZ, Grandinetti J, Wang G, Jia X: Top-level Design and Simulated Performance of the First Portable CT-MR scanner. IEEE Access, doi:10.1109/ACCESS.2022.3208278, 2022
-  
-## Auto-driving Vehicle for Affordable Tomo-Analytic Robots (AVATAR)
-
-Given unprecedented progresses in the engineering field over the past decade or so, the development of AVATAR becomes feasible to integrate cutting-edge machine learning, auto-driving, medical imaging, robot, computer vision, healthcare metaverse, high-performance computing, and internet technologies, and will eventually change the landscape of the imaging world. This is particularly helpful for cancer screening, diagnosis, and follow-up in low-middle income countries (LMIC).  See more details in the [bilingual blog on AVATAR](https://mp.weixin.qq.com/s/dsZnqY-CeDYn1uBrZAFIXw) in Chinese (upper part) and English (lower part)
 
 <br/>
 <br/>
