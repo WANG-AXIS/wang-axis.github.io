@@ -11,6 +11,19 @@
   education5: 
 
 
+- name: Changsheng (Chelsen) Fang
+  photo: fangc.jpg
+  info: Postdoc Research Associate, 11/26 - Now
+  email: fangc@rpi.edu
+  url: https://chelxen.github.io
+  path:
+  number_educ: 3
+  education1: PhD, Computer Engineering, Univ. of Massachusetts Lowell, USA, 2026
+  education2: MS, The Hong Kong Polytechnic University
+  education3: Areas - Medical Imaging, CT Reconstruction, Generative Models
+  education4:
+
+
 # - name: Wenxiang Cong
 #   photo: congw2.jpg
 #   info: Research Scientist
