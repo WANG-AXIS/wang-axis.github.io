@@ -68,7 +68,7 @@ Building on our tomographic foundation model FORCE, the goal is to develop AI-po
 * Industrial grant: Applied Materials; PI: Ge Wang; Started: August 2026
 * Scientific foundation: [FORCE (IEEE Transactions on Medical Imaging, 2026)](https://doi.org/10.1109/TMI.2026.3669463)
 
-# Active projects: medical imaging
+# Active and proposed projects: medical imaging
 
 <p align = "left">
 <img src = "{{ site.url }}{{ site.baseurl }}/images/projects/projects_2026_fig2.png" style="width: 800px; max-width: 100%;">
@@ -76,6 +76,12 @@ Building on our tomographic foundation model FORCE, the goal is to develop AI-po
 <p align = "left">
 Figure 2. Conceptual illustrations: virtual CT simulation (left), cardiac CT (center), and photon-counting extremity CT (right). AI-generated; not experimental data.
 </p>
+
+## Next-Generation X-Ray and CT Simulation (XCIST 2.0)
+
+The goal is to develop and integrate computational models and algorithms into a next-generation X-ray and CT simulation platform to facilitate virtual imaging trials, quantitative image quality assessment, and regulatory science.
+
+* Collaboration: GE HealthCare and FDA; RPI PI: Ge Wang; Status: Proposed
 
 ## AI-Based Cardiac CT
 
