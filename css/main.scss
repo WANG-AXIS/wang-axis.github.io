@@ -148,3 +148,10 @@ firstp {
     -webkit-flex: 2;
     flex: 2;
 }
+
+/* Phones: keep images, videos and long links inside the screen */
+@media (max-width: 767px) {
+  body { overflow-wrap: break-word; }
+  img, iframe { max-width: 100%; }
+  iframe { height: auto; aspect-ratio: 16 / 9; }
+}

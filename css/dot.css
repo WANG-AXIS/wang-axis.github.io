@@ -51,3 +51,8 @@ fieldset[disabled] .btn-sample.active {
 .btn {
   text-transform: unset !important;
 }
+
+/* Phones: make each button as wide as its label */
+@media (max-width: 767px) {
+  .custom { width: auto !important; }
+}
