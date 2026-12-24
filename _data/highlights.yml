@@ -1,62 +1,52 @@
-- title: "Cross-Institutional Structured Radiology Reporting for Lung Cancer Screening"
-  image: Level2-Rep.png
-  description: We developed an open-source LLM to generate structured Level-2 radiology reports from free-text descriptions, addressing formatting errors, hallucinations, and privacy concerns. Using our dynamic template-constrained decoding scheme, our method improved LLAMA-3.1 by 10.42% and outperformed GPT-4o by 17.19%.
-  authors: Chuang Niu, Parisa Kaviani, Qing Lyu, Mannudeep K. Kalra, Christopher T. Whitlow, Ge Wang
+- title: "Tomographic Foundation Model—FORCE: Flow-Oriented Reconstruction Conditioning Engine"
+  image: FORCE.png
+  description: We developed a tomographic foundation model integrating Poisson flow generative modeling and physics-based data fidelity for diverse CT reconstruction tasks, outperforming existing unsupervised reconstruction methods.
+  authors: Wenjun Xia, Chuang Niu, Ge Wang
   link: 
-    url: https://arxiv.org/abs/2409.18319
-    display:  arXiv, 2409.18319, 2024
+    url: https://doi.org/10.1109/TMI.2026.3669463
+    display: IEEE Transactions on Medical Imaging 45(6):3137–3149, 2026
+  highlight: 1
+  news2: <a href="https://github.com/WANG-AXIS/FORCE">Open-source code</a>
+
+- title: "Medical Multimodal Multitask Foundation Model for Lung Cancer Screening"
+  image: SOGMAI.png
+  description: We developed M3FM to integrate volumetric CT images and diverse clinical data for 17 lung cancer screening-related tasks, demonstrating superior performance and cross-institutional generalizability.
+  authors: Chuang Niu, Qing Lyu, Christopher D. Carothers, Parisa Kaviani, Josh Tan, Pingkun Yan, Mannudeep K. Kalra, Christopher T. Whitlow, Ge Wang
+  link: 
+    url: https://doi.org/10.1038/s41467-025-56822-w
+    display: Nature Communications 16:1523, 2025
   highlight: 1
   news2:
 
-- title: "Review Article: Physics-Inspired Generative Models in Medical Imaging"
+- title: "PFCM: Poisson Flow Consistency Models for Low-Dose CT Image Denoising"
+  image: PFCM_process.jpg
+  description: We introduced a new family of generative models combining the robustness of Poisson flow models with the computational efficiency of single-step consistency models for low-dose and photon-counting CT imaging.
+  authors: Dennis Hein, Grant Stevens, Adam Wang, Ge Wang
+  link: 
+    url: https://doi.org/10.1109/TMI.2025.3558019
+    display: IEEE Transactions on Medical Imaging 44(7):2989–3001, 2025
+  highlight: 1
+  news2:
+
+- title: "Physics-Inspired Generative Models in Medical Imaging"
   image: PFCM2.png
-  description: Physics-inspired generative models, in particular diffusion and Poisson flow models, enhance Bayesian methods and promise great utilities in medical imaging. This review examines the transformative role of such generative methods. This review will hopefully give peers and learners a timely snapshot of this new family of physics-driven generative models.
+  description: We reviewed the mathematical foundations and medical imaging applications of diffusion and Poisson flow generative models, highlighting their potential for image reconstruction, synthesis, and analysis.
   authors: Dennis Hein, Afshin Bozorgpour, Dorit Merhof, Ge Wang
   link: 
-    url: https://arxiv.org/abs/2407.10856
-    display:  arXiv, 2407.10856, 2024 (to appear in Ann Rev BME, IF=12.8)
+    url: https://doi.org/10.1146/annurev-bioeng-102723-013922
+    display: Annual Review of Biomedical Engineering 27:499–525, 2025
   highlight: 1
   news2:
 
-- title: "Call for Collaboration: Towards a Nomenclature Consensus for Diverse Intelligent Systems"
-  image: Nomen.png
-  description: Disagreements about language use are common both between and within fields. Where interests require multidisciplinary collaboration or the field of research has the potential to impact society at large, it becomes critical to minimize these disagreements where possible. 
-  authors: Brett Kagan, Michael Mahlis, Anjali Bhat, Josh Bongard, Victor M. Cole, Phillip Corlett, Christopher Gyngell, Thomas Hartung, Bianca Jupp, Michael Levin, Tamra Lysaght, Nicholas Opie, Adeel Razi, Lena Smirnova, Ian Tennant, Peter Thestrup Wade, Ge Wang
+- title: "SPICE: Semantic Pseudo-Labeling for Image Clustering"
+  image: SPICE.png
+  description: We developed a semantic pseudo-labeling framework for unsupervised image clustering, substantially narrowing the performance gap between unsupervised and supervised image classification.
+  authors: Chuang Niu, Hongming Shan, Ge Wang
   link: 
-    url: https://doi.org/10.1016/j.xinn.2024.100658
-    display: Innovation 5(5):100658, 2024 (IF=33.1)
+    url: https://doi.org/10.1109/TIP.2022.3221290
+    display: IEEE Transactions on Image Processing 31:7264–7278, 2022
   highlight: 1
-  news2:
-
-- title: "Specialty-Oriented Generalist Medical AI for Chest CT Screening"
-  image: SOGMAI.png
-  description: Modern medical records include a vast amount of multimodal free text clinical data and imaging data. Fully mining such big data requires multitasking; otherwise, occult but important aspects may be overlooked. Here we propose the first-of-its-kind medical multimodal-multitask foundation model (M3FM) with application in lung cancer screening and related tasks.
-  authors: Chuang Niu, Qing Lyu, Christopher D. Carothers, Parisa Kaviani, Josh Tan, Pingkun Yan, Mannudeep K. Kalra, Christopher Whitlow, Ge Wang
-  link: 
-    url:  https://arxiv.org/abs/2304.02649
-    display: arXiv, 2024.100658, 2024 (pending review)
-  highlight: 1
-  news2:
-
-- title: "Learned Alternating Minimization Algorithm for Dual-domain Sparse-View CT Reconstruction"
-  image: LAMA.png
-  description: We propose a Learned Alternating Minimization Algorithm (LAMA) for dual-domain sparse-view CT image reconstruction. LAMA is induced by a variational model with learnable nonsmooth nonconvex regularizers, which are parameterized as composite functions of deep networks. We prove that LAMA is convergent for reliable image reconstruction.
-  authors: Chi Ding, Qingchao Zhang, Ge Wang, Xiaojing Ye, Yunmei Chen 
-  link: 
-    url: https://doi.org/10.1007/978-3-031-43999-5_17
-    display:  Proc. International Conference on MICCAI, 173-183, 2023
-  highlight: 1
-  news2:
-
-- title: "Medical Imaging in Increasing Dimensions"
-  image: AmeSci-Future-MI.png
-  description: In this popular science article, the historical development of medical imaigng technologie is discussed along with the bright perspective of this critical healthcare field. The story is presented through the lens of increasing image dimentionality from two to many and from real to imaginary.
-  authors: Ge Wang
-  link: 
-    url: https://www.americanscientist.org/article/medical-imaging-in-increasing-dimensions
-    display:  American Scientist 111:294-301, 2023
-  highlight: 1
-  news2:
+  news2: <a href="https://signalprocessingsociety.org/index.php/our-story/news-updates/2026/12/recognizing-excellence-2026-ieee-signal-processing-society-award-recipients">IEEE SPS Young Author Best Paper Award</a>
 
 - title: "Development of Metaverse for Intelligent Healthcare"
   image: Nature-MI-Metaverse.png
@@ -78,17 +68,6 @@
   highlight: 1
   news2:
 
-
-- title: "Machine Learning for Tomographic Imaging"
-  image: MLTI_IOP.jpg
-  description: We present a unified overview of deep-learning-based tomographic imaging. Key concepts, including classic reconstruction ideas and human vision inspired insights, are introduced as a foundation for a thorough examination of artificial neural networks and deep tomographic reconstruction. X-ray CT and MRI reconstruction methods are covered in detail, and other medical imaging applications are discussed as well. 
-  authors: Ge Wang, Yi Zhang, Xiaojing Ye and Xuanqin Mou
-  link:
-    url: https://iopscience.iop.org/book/978-0-7503-2216-4
-    display:  IOP Publishing, 2020
-  highlight: 1
-  news2:
-
 - title: "Competitive Performance of a Modularized Deep Neural Network Compared to Commercial Algorithms for Low-dose CT Image Reconstruction"
   image: Nature-MI-LDCT.png
   description: This study confirms that our deep learning approach performs either favourably or comparably in terms of noise suppression and structural fidelity, and is much faster than commercial iterative reconstruction algorithms.
@@ -99,27 +78,6 @@
   highlight: 1
   news2: <a href="https://www.nibib.nih.gov/news-events/newsroom/artificial-intelligence-enables-low-dose-ct-scans-faster-scan-time"> NIH NIBIB News </a>
 
-
-- title: "Image Reconstruction is a New Frontier of Machine Learning"
-  image: TMI_MLIC.jpg
-  description: This is the first special issue dedicated to the theme of "Machine Learning for Image Reconstruction". In addition to well-known analytic and iterative methods for tomographic image reconstruction, machine learning is an emerging approach for image reconstruction, and likewise image reconstruction is a new frontier of machine learning. There are exciting research and application opportunities ahead for smart imaging and precision medicine.
-  authors: Ge Wang, Jong Chu Ye, Klaus Mueller and Jeffrey A. Fessler
-  link:
-    url: https://ieeexplore.ieee.org/document/8359079
-    display:  IEEE Trans. on Medical Imaging 37:1289-1296, 2018
-  highlight: 1
-  news2:
-
-- title: "Machine Learning Will Transform Radiology Significantly within the Next 5 Years"
-  image: MP_ML.jpg
-  description: Top 10 most downloaded articles of Med. Phys.
-  authors: Ge Wang, Mannudeep K. Kalra and Colin G. Orton 
-  link:
-    url: https://aapm.onlinelibrary.wiley.com/doi/full/10.1002/mp.12204
-    display:  Medical physics 44:2041-2044, 2017 
-  highlight: 1
-  news2:
-
 - title: "Perspective on Deep Imaging"
   image: Perspective.jpg
   description: First perspective on machine learning / deep learning for tomographic imaging, as a roadmap for the new area of “deep reconstruction” / “deep imaging” and a basis for the 1st special journal issue on this theme (IEEE TMI) 
@@ -129,3 +87,74 @@
     display:  IEEE Access 4:8914-8924, 2016
   highlight: 1
   news2: <a href="https://ieeeaccess.ieee.org/featured-articles/deepimaging/">Featured by IEEE Access, 2018 </a>
+
+# Entries below have highlight: 0, so they are kept here but not shown under Highlights.
+- title: "Cross-Institutional Structured Radiology Reporting for Lung Cancer Screening"
+  image: Level2-Rep.png
+  description: We developed an open-source LLM to generate structured Level-2 radiology reports from free-text descriptions, addressing formatting errors, hallucinations, and privacy concerns. Using our dynamic template-constrained decoding scheme, our method improved LLAMA-3.1 by 10.42% and outperformed GPT-4o by 17.19%.
+  authors: Chuang Niu, Parisa Kaviani, Qing Lyu, Mannudeep K. Kalra, Christopher T. Whitlow, Ge Wang
+  link: 
+    url: https://arxiv.org/abs/2409.18319
+    display:  arXiv, 2409.18319, 2024
+  highlight: 0
+  news2:
+
+- title: "Call for Collaboration: Towards a Nomenclature Consensus for Diverse Intelligent Systems"
+  image: Nomen.png
+  description: Disagreements about language use are common both between and within fields. Where interests require multidisciplinary collaboration or the field of research has the potential to impact society at large, it becomes critical to minimize these disagreements where possible. 
+  authors: Brett Kagan, Michael Mahlis, Anjali Bhat, Josh Bongard, Victor M. Cole, Phillip Corlett, Christopher Gyngell, Thomas Hartung, Bianca Jupp, Michael Levin, Tamra Lysaght, Nicholas Opie, Adeel Razi, Lena Smirnova, Ian Tennant, Peter Thestrup Wade, Ge Wang
+  link: 
+    url: https://doi.org/10.1016/j.xinn.2024.100658
+    display: Innovation 5(5):100658, 2024 (IF=33.1)
+  highlight: 0
+  news2:
+
+- title: "Learned Alternating Minimization Algorithm for Dual-domain Sparse-View CT Reconstruction"
+  image: LAMA.png
+  description: We propose a Learned Alternating Minimization Algorithm (LAMA) for dual-domain sparse-view CT image reconstruction. LAMA is induced by a variational model with learnable nonsmooth nonconvex regularizers, which are parameterized as composite functions of deep networks. We prove that LAMA is convergent for reliable image reconstruction.
+  authors: Chi Ding, Qingchao Zhang, Ge Wang, Xiaojing Ye, Yunmei Chen 
+  link: 
+    url: https://doi.org/10.1007/978-3-031-43999-5_17
+    display:  Proc. International Conference on MICCAI, 173-183, 2023
+  highlight: 0
+  news2:
+
+- title: "Medical Imaging in Increasing Dimensions"
+  image: AmeSci-Future-MI.png
+  description: In this popular science article, the historical development of medical imaigng technologie is discussed along with the bright perspective of this critical healthcare field. The story is presented through the lens of increasing image dimentionality from two to many and from real to imaginary.
+  authors: Ge Wang
+  link: 
+    url: https://www.americanscientist.org/article/medical-imaging-in-increasing-dimensions
+    display:  American Scientist 111:294-301, 2023
+  highlight: 0
+  news2:
+
+- title: "Machine Learning for Tomographic Imaging"
+  image: MLTI_IOP.jpg
+  description: We present a unified overview of deep-learning-based tomographic imaging. Key concepts, including classic reconstruction ideas and human vision inspired insights, are introduced as a foundation for a thorough examination of artificial neural networks and deep tomographic reconstruction. X-ray CT and MRI reconstruction methods are covered in detail, and other medical imaging applications are discussed as well. 
+  authors: Ge Wang, Yi Zhang, Xiaojing Ye and Xuanqin Mou
+  link:
+    url: https://iopscience.iop.org/book/978-0-7503-2216-4
+    display:  IOP Publishing, 2020
+  highlight: 0
+  news2:
+
+- title: "Image Reconstruction is a New Frontier of Machine Learning"
+  image: TMI_MLIC.jpg
+  description: This is the first special issue dedicated to the theme of "Machine Learning for Image Reconstruction". In addition to well-known analytic and iterative methods for tomographic image reconstruction, machine learning is an emerging approach for image reconstruction, and likewise image reconstruction is a new frontier of machine learning. There are exciting research and application opportunities ahead for smart imaging and precision medicine.
+  authors: Ge Wang, Jong Chu Ye, Klaus Mueller and Jeffrey A. Fessler
+  link:
+    url: https://ieeexplore.ieee.org/document/8359079
+    display:  IEEE Trans. on Medical Imaging 37:1289-1296, 2018
+  highlight: 0
+  news2:
+
+- title: "Machine Learning Will Transform Radiology Significantly within the Next 5 Years"
+  image: MP_ML.jpg
+  description: Top 10 most downloaded articles of Med. Phys.
+  authors: Ge Wang, Mannudeep K. Kalra and Colin G. Orton 
+  link:
+    url: https://aapm.onlinelibrary.wiley.com/doi/full/10.1002/mp.12204
+    display:  Medical physics 44:2041-2044, 2017 
+  highlight: 0
+  news2:

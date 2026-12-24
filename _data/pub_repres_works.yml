@@ -1,4 +1,13 @@
 
+- title: Learned Alternating Minimization Algorithm for Dual-domain Sparse-View CT Reconstruction
+  author: Ding C, Zhang Q, Wang G, Ye X, Chen Y
+  venue: Proc. International Conference on MICCAI
+  year: 2023
+  arxiv: 
+  url: https://doi.org/10.1007/978-3-031-43999-5_17
+  code: 
+  type: works
+  
 - title: Deep learning predicts cardiovascular disease risks from lung cancer screening low dose computed tomography
   author: Chao HQ, Shan HM, Homayounieh F, Singh R, Khera RD, Guo HT, Su T, Wang G, Kalra MK, Yan PK
   venue: Nature Communications

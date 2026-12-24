@@ -1,3 +1,21 @@
+- title: "Call for Collaboration: Towards a Nomenclature Consensus for Diverse Intelligent Systems"
+  author: Kagan B, Mahlis M, Bhat A, Bongard J, Cole VM, Corlett P, Gyngell C, Hartung T, Jupp B, Levin M, Lysaght T, Opie N, Razi A, Smirnova L, Tennant I, Wade PT, Wang G
+  venue: Innovation
+  year: 2024
+  arxiv: 
+  url: https://doi.org/10.1016/j.xinn.2024.100658
+  code: 
+  type: perspective
+  
+- title: Medical Imaging in Increasing Dimensions
+  author: Wang G
+  venue: American Scientist
+  year: 2023
+  arxiv: 
+  url: https://www.americanscientist.org/article/medical-imaging-in-increasing-dimensions
+  code: 
+  type: perspective
+  
 - title: Development of Metaverse for Intelligent Healthcare. Nature Machine Intelligence
   author: Wang G, Badal A, Jia X, Maltz JS, Mueller K, Myers KJ, Niu C, Vannier MW, Yan PK, Yu Z, Zeng RP
   venue: Nature Machine Intelligence
@@ -22,6 +40,33 @@
   year: 2020
   arxiv: 
   url: https://www.nature.com/articles/s42256-020-00273-z
+  code: 
+  type: perspective
+  
+- title: Machine Learning for Tomographic Imaging
+  author: Wang G, Zhang Y, Ye XJ, Mou XQ
+  venue: IOP Publishing
+  year: 2020
+  arxiv: 
+  url: https://iopscience.iop.org/book/978-0-7503-2216-4
+  code: 
+  type: perspective
+  
+- title: Image Reconstruction is a New Frontier of Machine Learning
+  author: Wang G, Ye JC, Mueller K, Fessler JA
+  venue: IEEE Transactions on Medical Imaging
+  year: 2018
+  arxiv: 
+  url: https://ieeexplore.ieee.org/document/8359079
+  code: 
+  type: perspective
+  
+- title: Machine Learning Will Transform Radiology Significantly within the Next 5 Years
+  author: Wang G, Kalra MK, Orton CG
+  venue: Medical Physics
+  year: 2017
+  arxiv: 
+  url: https://aapm.onlinelibrary.wiley.com/doi/full/10.1002/mp.12204
   code: 
   type: perspective
   
