@@ -23,9 +23,9 @@ Figure: Image of the MARS-19 machine in CBIS.
 
 ### Key Features
 
-- Upto 14 Scans in One Day
+- Up to 14 Scans in One Day
 - Shorter scan time
-- Improved reconstructed
+- Improved reconstruction
 - MARS Material Decomposition algorithm.
 
 ### Scanning Diversity:
@@ -37,11 +37,10 @@ Figure: Image of the MARS-19 machine in CBIS.
 - Phantoms and Solutions
 
 <p align = "center">
-<img src = "https://raw.githubusercontent.com/WANG-AXIS/wang-axis.github.io/master/images/resourceImg/image0.jpeg" width="400" 
-height="200"/>
+<img src = "https://raw.githubusercontent.com/WANG-AXIS/wang-axis.github.io/master/images/resourceImg/image0.jpeg" width="400"/>
 </p>
 <p align = "center">
-Figure: Image of sacrifised mice scanning in MARS-19.
+Figure: Image of sacrificed mice scanning in MARS-19.
 </p>
 
 
@@ -62,7 +61,7 @@ Figure: Image of sacrifised mice scanning in MARS-19.
 ### Collaborators
 We are actively collaborating with external researchers interested in Contrast Agents, Reconstruction, Material Decomposition and more.
 - [Dr. Ryan Roeder](https://scholar.google.com/citations?user=ube4zJkAAAAJ&hl=en), University of Notre Dame. 
-- [Dr. Vahid Serpooshan](https://bme.gatech.edu/bme/faculty/Vahid-Serpooshan), Georgia Tech.
+- [Dr. Vahid Serpooshan](https://www.serpooshanlab.com/), Georgia Tech.
 - [Dr. Margarida M Barroso](https://www.amc.edu/Profiles/BarrosM.cfm), Albany Medical.
 
 

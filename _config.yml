@@ -19,6 +19,9 @@ include:
   - .htaccess
   - _pages
 
+# downloads: old PDFs from the site template. The rest repeats Jekyll's defaults, which this list replaces.
+exclude: [downloads, Gemfile, Gemfile.lock, node_modules, vendor]
+
 sass:
   sass_dir: _sass
 

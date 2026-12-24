@@ -439,6 +439,7 @@ button.back-fab { font-family: inherit; border: 0; cursor: pointer; }
   .group__head, .facts { position: static; }
   .group__desc { max-width: 60ch; }
   .project__grid { grid-template-columns: 1fr; }
+  .project__head h1 { overflow-wrap: anywhere; }
 }
 
 @media (max-width: 520px) {

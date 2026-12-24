@@ -18,7 +18,7 @@ permalink: /highlights/
 * 	[Spectrography](https://www.ncbi.nlm.nih.gov/pubmed/22129733) (2011) for 3D ultrahigh resolution tomographic reconstruction from scattering by multi-energy coherent radiation ([In Focus News](http://www.nature.com/polopoly_fs/1.9645!/import/pdf/480303a.pdf) in Nature)
 * 	[Axiomatic bibliometrics](https://www.ncbi.nlm.nih.gov/pubmed/23720314) (2013) to credit coauthors and rank institutions (in PNAS)
 * 	[Perspective article](https://ieeexplore.ieee.org/document/7733110/) (2016) on machine learning based tomographic image reconstruction
-* 	[TMI Special issue](https://ieee-tmi.org/fast-facts/featured-article.asp?id=30&title=Special-Issue-on-Machine-Learning-for-Image-Reconstruction,-June-2018) (2018) dedicated to machine learning for image reconstruction
+* 	[TMI Special issue](https://doi.org/10.1109/TMI.2018.2833635) (2018) dedicated to machine learning for image reconstruction
 * 	Competitive performance (2019) of [modularized deep learning for low-dose CT imaging](http://www.nature.com/articles/s42256-019-0057-9) relative to commercial iterative reconstruction (In [Nature Machine Intelligence](https://www.nature.com/articles/s42256-019-0057-9))
 * 	[IOP textbook on machine learning for tomographic reconstruction](https://iopscience.iop.org/book/978-0-7503-2216-4) (2019)
 * 	[National Academy of Inventors](https://news.rpi.edu/content/2019/12/03/ge-wang-named-fellow-national-academy-inventors) (2019)
