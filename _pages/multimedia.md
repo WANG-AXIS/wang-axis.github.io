@@ -16,6 +16,18 @@ permalink: /multimedia/
 
 ## Presentations
 
+#### Whole-Body CT-MRI Preventive Imaging (Ge Wang with GPT-6.3, 12/12/2026)
+<iframe width="640" height="360" src="https://www.youtube.com/embed/qDD9L182oGY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+#### Heuristics for CT Reconstruction, Part B: Interior Tomography (09/23/2026)
+<iframe width="640" height="360" src="https://www.youtube.com/embed/GLcR0wYt8nU?start=8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+#### Heuristics for CT Reconstruction, Part A: Spiral Cone-beam CT (05/26/2026)
+<iframe width="640" height="360" src="https://www.youtube.com/embed/yc1TQeq-bFA?start=16" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+#### AAPM History Interview: Ge Wang on Shaping Medical Physics (07/28/2025)
+<iframe width="640" height="360" src="https://www.youtube.com/embed/uix17zgqbAQ?start=2249" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 #### Tribute to Prof. Ulrich Bonse (Ge Wang presented on 08/22/2024; avatarized by Mr. Md Zabirul Islam on 08/25/24)
 <iframe width="640" height="360" src="https://www.youtube.com/embed/FGTP0W3RTiA?si=VO1rQdq4Y8vMRWR4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
