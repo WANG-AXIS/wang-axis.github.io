@@ -12,6 +12,11 @@
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
 <link rel="shortcut icon" type ="image/x-icon" href="{{ site.url }}{{ site.baseurl }}/images/favicon.ico">
 
+    {% unless page.content contains 'bootstrap.min.js' %}
+    <!-- jQuery and Bootstrap: needed by the phone menu. Skipped on pages that load their own copy. -->
+    <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script defer src="{{ site.url }}{{ site.baseurl }}/js/bootstrap.min.js"></script>
+    {% endunless %}
     <!-- Lightbox JavaScript -->
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
     <script>
