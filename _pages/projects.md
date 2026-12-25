@@ -59,16 +59,16 @@ Figure 1. Conceptual illustrations: TEM metrology (left) and X-ray semiconductor
 
 The goal is to develop a transmission electron microscopy (TEM) metrology world model for advanced semiconductor devices, integrating multiscale data, physical knowledge, and artificial intelligence to enhance quantitative characterization and intelligent metrology.
 
-* Industrial grant: IBM Research; RPI PI: Ge Wang; Planned start: January 2027
+* Industrial grant: IBM Research; RPI PI: Ge Wang; Planned period: January 2027–December 2028
 
 ## AI-Powered X-Ray Tomography for Semiconductor Devices
 
 Building on our tomographic foundation model FORCE, the goal is to develop AI-powered X-ray tomography techniques for advanced semiconductor devices, integrating physics-based models and generative AI for high-resolution imaging and metrology.
 
-* Industrial grant: Applied Materials; PI: Ge Wang; Started: August 2026
+* Industrial grant: Applied Materials; PI: Ge Wang; Period: August 2026–August 2029
 * Scientific foundation: [FORCE (IEEE Transactions on Medical Imaging, 2026)](https://doi.org/10.1109/TMI.2026.3669463)
 
-# Active and proposed projects: medical imaging
+# Active projects: medical imaging
 
 <p align = "left">
 <img src = "{{ site.url }}{{ site.baseurl }}/images/projects/projects_2026_fig2.png" style="width: 800px; max-width: 100%;">
@@ -81,19 +81,33 @@ Figure 2. Conceptual illustrations: virtual CT simulation (left), cardiac CT (ce
 
 The goal is to develop and integrate computational models and algorithms into a next-generation X-ray and CT simulation platform to facilitate virtual imaging trials, quantitative image quality assessment, and regulatory science.
 
-* Collaboration: GE HealthCare and FDA; RPI PI: Ge Wang; Status: Proposed
+* NIH/NCI U24CA288773; PI: Bruno De Man (GE HealthCare); RPI subcontract PI: Ge Wang; 09/15/2026–08/31/2031
+* Collaboration: GE HealthCare and FDA
 
 ## AI-Based Cardiac CT
 
 The goal is to develop an AI-based approach to freeze the beating heart in CT images within a 60-millisecond time window, reduce motion blurring, and facilitate analysis of coronary artery plaque.
 
-* NIH/NIBIB R01EB032807; PI: Hengyong Yu; RPI subcontract PI: Ge Wang; 03/01/2023–02/28/2027
+* NIH/NIBIB R01EB032807; PI: Hengyong Yu; RPI subcontract PI: Ge Wang; 05/01/2023–02/28/2028
 
 ## Unsupervised Deep Photon-Counting CT Reconstruction for Human Extremity Imaging
 
 The goal is to develop unsupervised deep learning methods for few-view, low-dose image reconstruction with improved spatial resolution and computational efficiency, without requiring ground-truth images for training.
 
 * NIH/NIBIB R01EB034737; PI: Hengyong Yu; RPI subcontract PI: Ge Wang; 07/01/2023–04/30/2027
+
+## Adversarially Based Virtual CT Workflow for Evaluation of AI Imaging
+
+Virtual CT workflow for regulatory evaluation and monitoring of AI imaging software.
+
+<p align = "left">
+<img src = "https://raw.githubusercontent.com/WANG-AXIS/wang-axis.github.io/master/images/projects/adversarially_based_ct2.png" width="600">
+</p>
+
+* Grant: NIH/NIBIB R01EB032716
+* Multi-PIs: Ge Wang\*, Klaus Mueller (Stony Brook), Xun Jia (JHU), Rongping Zeng (FDA)
+* Period: 04/01/2022 – 12/31/2026
+* For more details, [visit website](https://ctaiworkflow.github.io/)
 
 <br/>
 <br/>
@@ -152,7 +166,7 @@ Deep learning for CT metal artifact reduction in proton therapy.
 
 * Grant: NIH/NIBIB R01EB031102
 * Multi-PIs: Ge Wang\*, Bruno De Man (GE), Harald Paganetti (Harvard)
-* Period: 09/01/2021 – 08/31/2025
+* Period: 09/15/2021 – 09/14/2025
 * For more details, [visit website](https://deepcodemar.github.io/)
 
 ## Photon-Counting CT and Optical Molecular Tomography
@@ -165,21 +179,8 @@ Preclinical hybrid energy-resolved micro-CT and optical tomography for breast tu
 
 * Grant: NIH/NCI R01CA237267
 * Multi-PIs: Ge Wang\*, Xavier Intes, Barroso, Margarida (Albany Medical Center)
-* Period: 09/01/2019 – 08/31/2024
+* Period: 09/12/2019 – 08/31/2025
 * For more details, [visit website](https://hotgem.github.io/)
-
-## Adversarially Based Virtual CT Workflow for Evaluation of AI Imaging
-
-Virtual CT workflow for regulatory evaluation and monitoring of AI imaging software.
-
-<p align = "left">
-<img src = "https://raw.githubusercontent.com/WANG-AXIS/wang-axis.github.io/master/images/projects/adversarially_based_ct2.png" width="600">
-</p>
-
-* Grant: NIH/NIBIB R01EB032716
-* Multi-PIs: Ge Wang\*, Klaus Mueller (Stony Brook), Xun Jia (JHU), Rongping Zeng (FDA)
-* Period: 04/01/2022 – 03/31/2026
-* For more details, [visit website](https://ctaiworkflow.github.io/)
 
 ## Cardiac CT Deblooming
 
@@ -191,7 +192,7 @@ Dual-domain deep learning to mitigate blooming artifacts without expensive hardw
 
 * Grant: NIH R01HL151561
 * Multi-PIs: Bruno De Man\* (GE), Ge Wang, James Min (Cleerly/Cornell)
-* Period: 04/01/2020 – 06/30/2025
+* Period: 09/01/2020 – 06/30/2026
 
 ## SPECT with a Compton Camera for Thyroid Cancer Imaging
 
@@ -199,7 +200,7 @@ Design of a high-efficiency tomographic imaging system based on a Compton camera
 
 * Grant: NIH/NCI R21CA264772
 * MPIs: Hengyong Yu\*, Ge Wang
-* Project schedule: 05/01/2021 – 08/30/2024
+* Project schedule: 09/16/2021 – 06/30/2025
 
 ## Radiomic Markers of Response and Recurrence for Cancer Patients
 
@@ -207,7 +208,7 @@ Development and external validation of robust quantitative imaging features.
 
 * Grant: NIH/NCI R01CA233888
 * Sub-PI: Wang
-* Project schedule: 03/01/2019 – 08/31/2024
+* Project schedule: 03/01/2019 – 08/31/2025
 
 ## Deep Learning for Medical CT
 
