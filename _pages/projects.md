@@ -46,35 +46,13 @@ which is the first of its kind in the world (https://ima.umn.edu/2019-2020/SW10.
 <br/>
 <br/>
 
-# Active and upcoming projects: semiconductor imaging
-
-<p align = "left">
-<img src = "{{ site.url }}{{ site.baseurl }}/images/projects/projects_2026_fig1.png" style="width: 800px; max-width: 100%;">
-</p>
-<p align = "left">
-Figure 1. Conceptual illustrations: TEM metrology (left) and X-ray semiconductor tomography (right). AI-generated; not experimental data.
-</p>
-
-## TEM Metrology World Model for Advanced Semiconductor Devices
-
-The goal is to develop a transmission electron microscopy (TEM) metrology world model for advanced semiconductor devices, integrating multiscale data, physical knowledge, and artificial intelligence to enhance quantitative characterization and intelligent metrology.
-
-* Industrial grant: IBM Research; RPI PI: Ge Wang; Planned period: January 2027–December 2028
-
-## AI-Powered X-Ray Tomography for Semiconductor Devices
-
-Building on our tomographic foundation model FORCE, the goal is to develop AI-powered X-ray tomography techniques for advanced semiconductor devices, integrating physics-based models and generative AI for high-resolution imaging and metrology.
-
-* Industrial grant: Applied Materials; PI: Ge Wang; Period: August 2026–August 2029
-* Scientific foundation: [FORCE (IEEE Transactions on Medical Imaging, 2026)](https://doi.org/10.1109/TMI.2026.3669463)
-
-# Active projects: medical imaging
+# Active and upcoming projects
 
 <p align = "left">
 <img src = "{{ site.url }}{{ site.baseurl }}/images/projects/projects_2026_fig2.png" style="width: 800px; max-width: 100%;">
 </p>
 <p align = "left">
-Figure 2. Conceptual illustrations: virtual CT simulation (left), cardiac CT (center), and photon-counting extremity CT (right). AI-generated; not experimental data.
+Figure 1. Conceptual illustrations: virtual CT simulation (left), cardiac CT (center), and photon-counting extremity CT (right). AI-generated; not experimental data.
 </p>
 
 ## Next-Generation X-Ray and CT Simulation (XCIST 2.0)
@@ -83,6 +61,34 @@ The goal is to develop and integrate computational models and algorithms into a 
 
 * NIH/NCI U24CA288773; PI: Bruno De Man (GE HealthCare); RPI subcontract PI: Ge Wang; 09/15/2026–08/31/2031
 * Collaboration: GE HealthCare and FDA
+
+## AI-Powered X-Ray Tomography for Semiconductor Devices
+
+Building on our tomographic foundation model FORCE, the goal is to develop AI-powered X-ray tomography techniques for advanced semiconductor devices, integrating physics-based models and generative AI for high-resolution imaging and metrology.
+
+<p align = "left">
+<img src = "{{ site.url }}{{ site.baseurl }}/images/projects/projects_2026_xray_tem.png" style="width: 800px; max-width: 100%;">
+</p>
+<p align = "left">
+Figure 2. Conceptual illustrations: X-ray semiconductor tomography (left) and TEM metrology (right). AI-generated; not experimental data.
+</p>
+
+* Industrial grant: Applied Materials; PI: Ge Wang; Period: August 2026–August 2029
+* Scientific foundation: [FORCE (IEEE Transactions on Medical Imaging, 2026)](https://doi.org/10.1109/TMI.2026.3669463)
+
+## TEM Metrology World Model for Advanced Semiconductor Devices
+
+The goal is to develop a transmission electron microscopy (TEM) metrology world model for advanced semiconductor devices, integrating multiscale data, physical knowledge, and artificial intelligence to enhance quantitative characterization and intelligent metrology.
+
+* Industrial grant: IBM Research; RPI PI: Ge Wang; Planned period: January 2027–December 2028
+
+## Deep Learning for Medical CT
+
+Development of medical CT algorithms.
+
+* Industrial grant: General Electric (USA)
+* PI: Wang
+* Period: 01/02/2021 – Present
 
 ## AI-Based Cardiac CT
 
@@ -209,14 +215,6 @@ Development and external validation of robust quantitative imaging features.
 * Grant: NIH/NCI R01CA233888
 * Sub-PI: Wang
 * Project schedule: 03/01/2019 – 08/31/2025
-
-## Deep Learning for Medical CT
-
-Development of medical CT algorithms.
-
-* Industrial grant: General Electric (USA)
-* PI: Wang
-* Project schedule: 01/01/2021– 12/31/2024
 
 <br/>
 <br/>

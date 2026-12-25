@@ -8,6 +8,16 @@
   highlight: 1
   news2: <a href="https://github.com/WANG-AXIS/FORCE">Open-source code</a>
 
+- title: "The Current and Future Landscape of AI Foundation Models for Cancer Management"
+  image: Nature-Comm-Cancer-FM.jpg
+  description: In this invited comment, we analyze state-of-the-art foundation models for cancer management and argue that the next generation will be defined by multimodality, enhanced reasoning, maximized openness, and sustained human guidance.
+  authors: Chuang Niu, Ge Wang
+  link: 
+    url: https://doi.org/10.1038/s41467-026-72576-5
+    display: Nature Communications 17:5277, 2026
+  highlight: 1
+  news2: 'Image: Fig. 1 of the paper, <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>'
+
 - title: "Medical Multimodal Multitask Foundation Model for Lung Cancer Screening"
   image: SOGMAI.png
   description: We developed M3FM to integrate volumetric CT images and diverse clinical data for 17 lung cancer screening-related tasks, demonstrating superior performance and cross-institutional generalizability.
@@ -55,6 +65,16 @@
   link: 
     url: https://www.nature.com/articles/s42256-022-00549-6
     display:  Nature Machine Intelligence 4:922-929, 2022
+  highlight: 1
+  news2:
+
+- title: "Deep Learning Predicts Cardiovascular Disease Risks from Lung Cancer Screening Low Dose Computed Tomography"
+  image: Nature-Comm-CVD.png
+  description: We developed a deep learning model that estimates cardiovascular disease risk from lung cancer screening CT, achieving an AUC of 0.871 on a separate test set of 2,085 subjects, with further validation on an independent dataset of 335 subjects.
+  authors: Hanqing Chao, Hongming Shan, Fatemeh Homayounieh, Ramandeep Singh, Ruhani Doda Khera, Hengtao Guo, Timothy Su, Ge Wang, Mannudeep K. Kalra, Pingkun Yan
+  link: 
+    url: https://doi.org/10.1038/s41467-021-23235-4
+    display: Nature Communications 12:2963, 2021
   highlight: 1
   news2:
 
