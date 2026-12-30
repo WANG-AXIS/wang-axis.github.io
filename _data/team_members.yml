@@ -191,6 +191,27 @@
   education2: Areas - Generative AI, Medical Imaging.
 
 
+- name: Uwe Kruger
+  photo: krugeu.jpg
+  info: Professor of Practice, Biomedical Engineering; Lab Collaborator
+  email: krugeu@rpi.edu
+  url: https://faculty.rpi.edu/uwe-kruger
+  path:
+  number_educ: 2
+  education1: PhD, Univ. of Manchester, UK, 2002
+  education2: Areas - Statistical Monitoring, Machine Learning, Data Science
+
+- name: Jennifer Ferina
+  photo: ferinaj.jpg
+  info: Editorial Assistant, IEEE Transactions on Medical Imaging; Lab Collaborator
+  email: jferina@ieee.org
+  url: https://scholar.google.com/citations?user=OhQvEDAAAAAJ&hl=en
+  path:
+  number_educ: 2
+  education1: PhD, Biomedical Engineering, Rensselaer Polytechnic Institute, USA, 2025
+  education2: Areas - Machine Learning, Autism Spectrum Disorder
+
+
 # - name: Shuang Zhang
 #   photo: shuang.jpeg
 #   info: Research Associate, 05/24 - Now
