@@ -193,7 +193,7 @@
 
 - name: Uwe Kruger
   photo: krugeu.jpg
-  info: Professor of Practice, Biomedical Engineering; Lab Collaborator
+  info: Professor of Practice, Biomedical Engineering
   email: krugeu@rpi.edu
   url: https://faculty.rpi.edu/uwe-kruger
   path:
@@ -203,7 +203,7 @@
 
 - name: Jennifer Ferina
   photo: ferinaj.jpg
-  info: Editorial Assistant, IEEE Transactions on Medical Imaging; Lab Collaborator
+  info: Visiting Scholar; Editorial Assistant, IEEE Transactions on Medical Imaging
   email: jferina@ieee.org
   url: https://scholar.google.com/citations?user=OhQvEDAAAAAJ&hl=en
   path:
